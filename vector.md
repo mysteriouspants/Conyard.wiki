@@ -1,12 +1,14 @@
-# What?
+# Vector
+
+## What?
 
 This is a really cut-down vector implementation in pure C. The objective is a generated vector that is native to a specific type - no crazy `void*` typecasting all over the place.
 
-# Why?
+## Why?
 
 You'll want to use this if you have found yourself in a bottleneck on another data structure, though the most notable culprit would be `NSArray`. Because this is all pure C, it avoids Objective-C message dispatch and the layers of indirection in Objective-C's weak-ivar lookups. Plus obfuscating your code with all kinds of über-performant bare C code looks awesome.
 
-# How
+## How
 
 Usage: `rake vector[name, type, file]`
 
@@ -28,6 +30,6 @@ What I would get are two files, `~/Code/test/int-vector.gen.h` and `~/Code/test/
     // ...
     int_vector_free(v);
     
-# Other Notes
+## Other Notes
 
 This vector is built to be lean and mean. It performs no input sanity checking, and it really doesn't give a crap about what you do to it. Garbage in, garbage out (or possibly a segfault). It also supports `free_with_block` and `remove_range_with_block`, the purpose of which is the ability to `release` Objective-C objects that may be managed by the vector.
