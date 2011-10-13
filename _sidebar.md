@@ -1,3 +1,3 @@
 **Recipes**
 
-* [[vector]]
+* [[vector]] Pure C
