@@ -1,5 +1,3 @@
-## Vector
-
 Usage: `rake vector[name, type, file]`
 
 * `name` is the name of the vector in code.
