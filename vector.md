@@ -1,3 +1,13 @@
+# What?
+
+This is a really cut-down vector implementation in pure C. The objective is a generated vector that is native to a specific type - no crazy `void*` typecasting all over the place.
+
+# Why?
+
+You'll want to use this if you have found yourself in a bottleneck on another data structure, though the most notable culprit would be `NSArray`. Because this is all pure C, it avoids Objective-C message dispatch and the layers of indirection in Objective-C's weak-ivar lookups. Plus obfuscating your code with all kinds of über-performant bare C code looks awesome.
+
+# How
+
 Usage: `rake vector[name, type, file]`
 
 * `name` is the name of the vector in code.
@@ -18,6 +28,6 @@ What I would get are two files, `~/Code/test/int-vector.gen.h` and `~/Code/test/
     // ...
     int_vector_free(v);
     
-This vector is built to be lean and mean. It performs no input sanity checking, and it really doesn't give a crap about what you do to it. Garbage in, garbage out (or possibly a segfault). It also supports `free_with_block` and `remove_range_with_block`, the purpose of which is the ability to `release` Objective-C objects that may be managed by the vector.
+# Other Notes
 
-C arrays are much faster than `NSArray`, though they are a heck of a lot harder to work with. If you're having an issue with the performance of an `NSArray`, then this might be your answer. The actual data type is really really simple, so you could very easily write your own custom functions to handle specialized operations. I've just included the basic things that I think are necessary.
+This vector is built to be lean and mean. It performs no input sanity checking, and it really doesn't give a crap about what you do to it. Garbage in, garbage out (or possibly a segfault). It also supports `free_with_block` and `remove_range_with_block`, the purpose of which is the ability to `release` Objective-C objects that may be managed by the vector.
