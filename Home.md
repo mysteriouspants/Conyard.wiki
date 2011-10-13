@@ -1,4 +1,4 @@
-[[conyard.png|float=right]]
+[[conyard.png|float=right|align=right]]
 
 # Conyard
 
