@@ -1,4 +1,4 @@
-**[[Home|Conyard]]**
+**[[[[conyard.png|float=right|align=right]]|Conyard]]**
 
 **Structure Kits**
 
