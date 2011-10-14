@@ -6,11 +6,11 @@ This is a really cut-down vector implementation in pure C. The objective is a ge
 
 ## Why?
 
-You'll want to use this if you have found yourself in a bottleneck on another data structure, though the most notable culprit would be `NSArray`. Because this is all pure C, it avoids Objective-C message dispatch and the layers of indirection in Objective-C's weak-ivar lookups. Plus obfuscating your code with all kinds of über-performant bare C code looks awesome.
+You'll want to use this if you have found yourself in a bottleneck on another data structure, though the most notable culprit would be `NSArray` or `std::vector`. Because this is all pure C, it avoids Objective-C message dispatch and the layers of indirection in both C++ and Objective-C ivar lookups. Plus obfuscating your code with all kinds of über-performant bare C code looks awesome and totally ensures your job security.
 
 ## How
 
-Usage: `rake vector[name, type, file]`
+Usage: `conyard generate:vector[name, type, file]`
 
 * `name` is the name of the vector in code.
 * `type` is the data type that the vector will contain.
@@ -18,7 +18,7 @@ Usage: `rake vector[name, type, file]`
 
 So if I ran this:
 
-    rake vector[int_vector, int, ~/Code/test/int-vector]
+    conyard generate:vector[int_vector, int, ~/Code/test/int-vector]
 
 What I would get are two files, `~/Code/test/int-vector.gen.h` and `~/Code/test/int-vector.gen.c`. I would use the vector like so:
 
@@ -33,3 +33,5 @@ What I would get are two files, `~/Code/test/int-vector.gen.h` and `~/Code/test/
 ## Other Notes
 
 This vector is built to be lean and mean. It performs no input sanity checking, and it really doesn't give a crap about what you do to it. Garbage in, garbage out (or possibly a segfault). It also supports `free_with_block` and `remove_range_with_block`, the purpose of which is the ability to `release` Objective-C objects that may be managed by the vector.
+
+I have plans to build add-on generators which will provide fun stuff like searching and sorting.
