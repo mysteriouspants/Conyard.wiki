@@ -1,4 +1,4 @@
-[[conyard.png|align=center]]
+[[conyard.png|float=left|align=center]]
 
 **[[Conyard|Home]]**
 
