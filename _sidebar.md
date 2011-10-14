@@ -1,3 +1,3 @@
-**Recipes**
+**Structure Kits**
 
 * [[vector]] Pure C
