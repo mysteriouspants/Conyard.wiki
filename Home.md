@@ -8,6 +8,6 @@ Conyard is now a Ruby Gem. You can install it using normal Gem commands:
 
 From there, Conyard functions like a normal Gem. If I wanted a fast vector of `CGPoint`s, I'd use the following:
 
-    conyard generate:vector[pointvec, CGPoint, pointvec]
+    conyard-vector generate pointvec CGPoint pointvec nil nil
 
 ... Which is the code equivalent of "Siri, make a fast C vector of type name `pointvec` that contains `CGPoint` data in the files `pointvec.gen.h` and `pointvec.gen.c`" only Siri won't write code for you. I, on the other hand, will.
