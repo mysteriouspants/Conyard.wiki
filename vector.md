@@ -10,15 +10,17 @@ You'll want to use this if you have found yourself in a bottleneck on another da
 
 ## How
 
-Usage: `conyard generate:vector[name, type, file]`
+Usage: `conyard-vector generate name type file local_headers global_headers`
 
 * `name` is the name of the vector in code.
 * `type` is the data type that the vector will contain.
 * `file` is the output location of the files to be generated.
+* `local_headers` is a comma-separated list of files that will be included using double-quotes, or `nil` for no included headers.
+* `global_headers` is a comma-separated list of files that will be included using angle-brackets, or `nil` for no included headers.
 
 So if I ran this:
 
-    conyard generate:vector[int_vector, int, ~/Code/test/int-vector]
+    conyard-vector generate int_vector int ~/Code/test/int-vector nil nil
 
 What I would get are two files, `~/Code/test/int-vector.gen.h` and `~/Code/test/int-vector.gen.c`. I would use the vector like so:
 
