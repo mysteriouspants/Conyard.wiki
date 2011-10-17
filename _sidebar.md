@@ -5,3 +5,7 @@
 **Structure Kits**
 
 * [[vector]] Pure C
+
+**Boilerplate Code**
+
+* [[NSCoding]] Cocoa/Objective-C
