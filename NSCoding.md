@@ -80,7 +80,3 @@ As output I would get this:
     }
 
 (Among some other things which really aren't too interesting). Please note that the exact output might change in later versions.
-    
-## Other Notes
-
-I'm using my best existing technique for generating `NSCoding` code, detailed on [[my blog|http://chrismiller.at/blog/2011/09/20/nscoding-tips/]].
